@@ -1,0 +1,77 @@
+Topic 1 – Getting Started with AI & Linear Regression
+
+Load the California Housing
+
+Fit a Linear Regression model using scikit-learn.
+
+Measure performance using RMSE and R²
+
+Try removing/adding features to see how it affects performance.
+
+
+Topic 2 – Classification with Logistic Regression
+
+Use Iris dataset for multiclass classification.
+
+Train logistic regression, visualize confusion matrix.
+
+Experiment with regularization (C parameter) and see how accuracy changes
+
+
+Topic 3 – Decision Trees (Regression & Classification)
+
+Use decision tree regression for California Housing with different splitting criteria (Gini, entropy, ...).
+
+Use decision tree classification for Iris dataset.
+
+Visualize the tree with plot_tree.
+
+Limit tree depth and compare performance.
+
+
+Topic 4 – Random Forest Basics
+
+Use Random Forest for classification (Iris) & regression (California Housing).
+
+Extract feature importances and plot them.
+
+Compare Random Forest accuracy to Decision Tree.
+
+
+Topic 5 – Random Forest Feature Influence
+
+Use a dataset like Wine Quality.
+
+Train a Random Forest, rank features by importance.
+
+Retrain using only top features, compare performance.
+
+
+
+Topic 6 – Intro to Neural Networks
+
+Implement a simple MLPRegressor in scikit-learn for regression.
+
+Compare to Linear Regression performance.
+
+
+Topic 7 – MLP for Classification
+
+Use MLPClassifier on Iris dataset.
+
+Tune hidden layer sizes and activation functions.
+
+Try with/without feature scaling and compare accuracy.
+
+
+Topic 8 – Model Evaluation & Cross-Validation
+
+Apply cross-validation to all previous models on a chosen dataset.
+
+Compare performance variance.
+
+Topic 9 – Hyperparameter Tuning
+
+Use GridSearchCV to tune hyperparameters for Random Forest and MLPClassifier.
+
+Compare tuned vs untuned performance.
